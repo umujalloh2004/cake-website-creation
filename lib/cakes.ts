@@ -8,6 +8,8 @@ export type CakeDesign = {
   description: string
   difficulty: 'Easy' | 'Medium' | 'Advanced'
   bestFor: string
+  price: number
+  serves: string
 }
 
 export const cakeCategories: Array<'All' | CakeCategory> = [
@@ -27,6 +29,8 @@ export const cakeDesigns: CakeDesign[] = [
       'Glossy ganache cascades over the edges, crowned with macarons, berries and treats piled high.',
     difficulty: 'Medium',
     bestFor: 'Birthdays',
+    price: 65,
+    serves: '12–16',
   },
   {
     id: 'naked',
@@ -37,6 +41,8 @@ export const cakeDesigns: CakeDesign[] = [
       'A thin scrape of frosting reveals the sponge layers beneath — rustic, relaxed and finished with fresh fruit.',
     difficulty: 'Easy',
     bestFor: 'Garden parties',
+    price: 45,
+    serves: '10–14',
   },
   {
     id: 'floral',
@@ -47,6 +53,8 @@ export const cakeDesigns: CakeDesign[] = [
       'Hand-piped roses, peonies and blossoms in soft pastels turn the whole cake into a bouquet.',
     difficulty: 'Advanced',
     bestFor: 'Anniversaries',
+    price: 95,
+    serves: '14–18',
   },
   {
     id: 'geode',
@@ -57,6 +65,8 @@ export const cakeDesigns: CakeDesign[] = [
       'Sparkling rock-candy crystals appear to burst from inside the cake, edged with shimmering gold leaf.',
     difficulty: 'Advanced',
     bestFor: 'Statement events',
+    price: 150,
+    serves: '20–30',
   },
   {
     id: 'vintage',
@@ -67,6 +77,8 @@ export const cakeDesigns: CakeDesign[] = [
       'Ornate over-piped frills, swags and cherries inspired by retro British cake decorating.',
     difficulty: 'Medium',
     bestFor: 'Celebrations',
+    price: 75,
+    serves: '12–16',
   },
   {
     id: 'minimal',
@@ -77,5 +89,7 @@ export const cakeDesigns: CakeDesign[] = [
       'Smooth matte frosting and a single sculptural accent — proof that less really can be more.',
     difficulty: 'Medium',
     bestFor: 'Modern weddings',
+    price: 120,
+    serves: '16–24',
   },
 ]
